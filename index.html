@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Explore comfortable and memorable journeys with Hashika Holidays. Find the right vehicle for your next trip.">
+  <title>Hashika Holidays | Every Journey Matters</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- PAGE LOADER -->
+  <div class="loader" id="loader">
+    <img src="/assets/optimized/hashika-logo.webp" alt="Hashika Holidays">
+    <span>HASHIKA HOLIDAYS</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="brand">
+      <img src="/assets/optimized/hashika-logo.webp" alt="Hashika Holidays logo">
+      <span>HASHIKA <strong>HOLIDAYS</strong></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="index.html#fleet">Services</a>
+      <a href="index.html#contact" class="nav-contact">Contact Us</a>
+      <a href="reviews.html">Customer Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="hero-slides">
+
+        <div class="hero-slide active">
+          <img src="/assets/TT1.jpeg" alt="Hashika Holidays Tempo Traveller 1">
+        </div>
+
+        <div class="hero-slide">
+          <img src="/assets/TT2.jpeg" alt="Hashika Holidays Tempo Traveller 2">
+        </div>
+
+        <div class="hero-slide">
+          <img src="/assets/TT3.jpeg" alt="Hashika Holidays Tempo Traveller 3">
+        </div>
+
+        <div class="hero-slide">
+          <img src="/assets/car1.jpeg" alt="Hashika Holidays Car 1">
+        </div>
+
+        <div class="hero-slide">
+          <img src="/assets/car2.jpeg" alt="Hashika Holidays Car 2">
+        </div>
+
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow hero-eyebrow">YOUR JOURNEY, OUR PRIORITY</span>
+
+        <h1>Every journey deserves a <em>beautiful beginning.</em></h1>
+
+        <p>
+          Discover the freedom of travelling together. Explore new destinations
+          and make every journey memorable with Hashika Holidays.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#fleet" class="button button-gold">Explore Our Fleet <span>↗</span></a>
+          <a href="#contact" class="button button-outline">Get In Touch <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-controls">
+        <button id="heroPrev" aria-label="Previous slide">←</button>
+
+        <div class="hero-dots">
+          <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+          <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+          <button class="hero-dot" data-slide="4" aria-label="Slide 5"></button>
+        </div>
+
+        <button id="heroNext" aria-label="Next slide">→</button>
+      </div>
+
+      <div class="hero-bottom-note">TRAVEL • EXPLORE • EXPERIENCE</div>
+
+    </section>
+
+    <!-- ABOUT VIDEO SECTION -->
+    <section class="section about-section" id="about">
+
+      <video class="about-background-video"
+             autoplay
+             muted
+             loop
+             playsinline
+             preload="metadata">
+        <source src="/assets/v2-optimized.mp4" type="video/mp4">
+      </video>
+
+      <div class="about-video-overlay"></div>
+
+      <div class="about-content">
+        <h2>Making every journey a <em>memory.</em></h2>
+      </div>
+
+    </section>
+
+    <!-- FLEET / OUR VEHICLES -->
+    <section class="section fleet-section" id="fleet">
+      <div class="section-container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">02 — OUR VEHICLES</span>
+          <h2>Find the right ride for your <em>journey.</em></h2>
+
+          <p>
+            <h3 class="travel-services-title">
+              <strong>Travel</strong> <span>Services</span>
+            </h3>
+          </p>
+        </div>
+
+        <div class="fleet-grid">
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/TT.jpeg" alt="13 Seater Tempo Traveller">
+              <span class="fleet-tag">GROUP TRAVEL</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">COMFORTABLE GROUP JOURNEYS</span>
+              <h3>Tempo Traveller</h3>
+              <p>A comfortable option for family trips, friends and group journeys.</p>
+              <div class="vehicle-specs">
+                <span>👥 13 Seater</span>
+                <span>✦ Group Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/car.jpeg" alt="5 Seater Car">
+              <span class="fleet-tag">PERSONAL TRAVEL</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">EASY AND CONVENIENT</span>
+              <h3>5-Seater Car</h3>
+              <p>A convenient choice for smaller families and personal travel.</p>
+              <div class="vehicle-specs">
+                <span>👥 5 Seater</span>
+                <span>✦ Personal Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/7-seater.jpg" alt="7 Seater Car">
+              <span class="fleet-tag">FAMILY TRAVEL</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">SPACE FOR EVERYONE</span>
+              <h3>7-Seater Car</h3>
+              <p>A spacious option for families and small groups travelling together.</p>
+              <div class="vehicle-specs">
+                <span>👥 7 Seater</span>
+                <span>✦ Family Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/optimized/50_seat.webp" alt="49 Seater Bus">
+              <span class="fleet-tag">LARGE GROUPS</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">TRAVEL TOGETHER</span>
+              <h3>49-Seater Bus</h3>
+              <p>A spacious travel option for large groups, events and tours.</p>
+              <div class="vehicle-specs">
+                <span>👥 49 Seater</span>
+                <span>✦ Group Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/optimized/21_seat.webp" alt="21 Seater Bus">
+              <span class="fleet-tag">GROUP TRAVEL</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">COMFORTABLE JOURNEYS</span>
+              <h3>21-Seater Bus</h3>
+              <p>A great option for medium-sized groups and family outings.</p>
+              <div class="vehicle-specs">
+                <span>👥 21 Seater</span>
+                <span>✦ Group Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/25_seat.jpeg" alt="23 Seater Bus">
+              <span class="fleet-tag">GROUP TRAVEL</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">SPACE AND COMFORT</span>
+              <h3>25-Seater Bus</h3>
+              <p>Ideal for group trips, outings and comfortable journeys together.</p>
+              <div class="vehicle-specs">
+                <span>👥 25 Seater</span>
+                <span>✦ Group Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="fleet-card reveal">
+            <div class="fleet-image">
+              <img src="/assets/33_seat.jpeg" alt="33 Seater Bus">
+              <span class="fleet-tag">LARGE GROUPS</span>
+            </div>
+            <div class="fleet-card-content">
+              <span class="fleet-category">TRAVEL TOGETHER</span>
+              <h3>33-Seater Bus</h3>
+              <p>Perfect for larger groups, tours, events and group journeys.</p>
+              <div class="vehicle-specs">
+                <span>👥 33 Seater</span>
+                <span>✦ Group Travel</span>
+              </div>
+              <a href="#contact" class="vehicle-enquire">Enquire Now <span>↗</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section services-section" id="services">
+      <div class="section-container">
+
+        <div class="section-heading reveal">
+          <span class="eyebrow">03 — WHY CHOOSE US</span>
+          <h2>Why travel with <em>Hashika Holidays?</em></h2>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-item reveal">
+            <span class="service-icon">✦</span>
+            <span>Reliable Journeys</span>
+          </div>
+
+          <div class="service-item reveal">
+            <span class="service-icon">♧</span>
+            <span>Safety Comes First</span>
+          </div>
+
+          <div class="service-item reveal">
+            <span class="service-icon">♙</span>
+            <span>Vehicles for Every Group</span>
+          </div>
+
+          <div class="service-item reveal">
+            <span class="service-icon">♡</span>
+            <span>Journeys Made Memorable</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS PROMOTIONAL SECTION -->
+    <section class="section reviews-section" id="reviews">
+      <div class="section-container reviews-inner reveal">
+
+        <span class="eyebrow">04 — YOUR EXPERIENCE MATTERS</span>
+
+        <h2>Every journey has a story. <em>Let's create yours.</em></h2>
+
+        <p>
+          Have a journey in mind? Contact Hashika Holidays and let's discuss
+          your travel plans.
+        </p>
+
+        <a href="#contact" class="button button-dark">Plan Your Journey <span>↗</span></a>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+
+        <div class="contact-heading reveal">
+          <span class="eyebrow">05 — GET IN TOUCH</span>
+          <h2>Let's plan your next <em>journey.</em></h2>
+
+          <p>
+            Have a question or looking to book a vehicle? Reach out to us
+            through any of the contact options below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- WHATSAPP -->
+          <a href="https://wa.me/918904049411"
+             target="_blank"
+             rel="noopener"
+             class="contact-card">
+
+            <span class="contact-icon whatsapp-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7a8.5 8.5 0 1 1 16.2-4Z"/>
+                <path d="M8.5 7.8c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.5-1.1.7-1.8.6-1.1-.2-2.4-.8-3.7-2-1.1-1-1.9-2.4-2.1-3.4-.2-.8 0-1.5.6-2.3Z"/>
+              </svg>
+            </span>
+
+            <span>WhatsApp</span>
+          </a>
+
+          <!-- INSTAGRAM -->
+          <a href="https://www.instagram.com/gowdru_hudga_9733_?bqrl=MWRyZmNkcnpzZm5i"
+             target="_blank"
+             rel="noopener"
+             class="contact-card">
+
+            <span class="contact-icon instagram-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+
+            <span>Instagram</span>
+          </a>
+
+          <!-- YOUTUBE -->
+          <a href="https://youtube.com/@gowdru_huduga_97?si=gNXrfhuBGjLoLUjK"
+             target="_blank"
+             rel="noopener"
+             class="contact-card">
+
+            <span class="contact-icon youtube-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="4"/>
+                <path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+
+            <span>YouTube</span>
+          </a>
+
+        </div>
+
+        <div class="contact-bottom reveal">
+          <div>
+            <span class="eyebrow">HASHIKA HOLIDAYS</span>
+            <h3>Your journey starts with a conversation.</h3>
+          </div>
+
+          <a href="https://wa.me/918904049411" target="_blank" rel="noopener" class="button button-gold">
+            Contact Us <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-container footer-content">
+
+      <a href="index.html" class="brand footer-brand">
+        <img src="/assets/optimized/hashika-logo.webp" alt="Hashika Holidays logo">
+        <span>HASHIKA <strong>HOLIDAYS</strong></span>
+      </a>
+
+      <p>Every journey deserves a beautiful beginning.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#fleet">Services</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="reviews.html">Customer Reviews</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> Hashika Holidays. All rights reserved.</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

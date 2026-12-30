@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf9f6">
+
+  <meta name="description" content="Read customer reviews and share your travel experience with Hashika Holidays.">
+
+  <title>Customer Reviews | Hashika Holidays</title>
+  <link rel="stylesheet" href="/src/reviews.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="reviews-header">
+    <a href="/" class="reviews-brand">
+      <img src="/assets/optimized/hashika-logo.webp" alt="Hashika Holidays">
+    </a>
+
+    <a href="/" class="back-home">← Back to Home</a>
+  </header>
+
+  <main>
+
+    <section class="reviews-hero">
+      <span class="section-label">HASHIKA HOLIDAYS</span>
+
+      <h1>Every Journey Has a Story.</h1>
+
+      <p>
+        Your experiences and words inspire us to make every journey
+        more comfortable and memorable.
+      </p>
+    </section>
+
+    <section class="customer-reviews-section">
+
+      <div class="reviews-heading">
+        <h2>What Our Customers Say</h2>
+        <p>Real experiences from our valued customers.</p>
+      </div>
+
+      <div id="reviewsList" class="reviews-list">
+        <p class="reviews-loading">Loading customer reviews...</p>
+      </div>
+
+    </section>
+
+    <section class="write-review-section">
+
+      <div class="write-review-content">
+
+        <span class="section-label">SHARE YOUR EXPERIENCE</span>
+
+        <h2>We'd Love to Hear From You</h2>
+
+        <p>
+          Travelled with Hashika Holidays? Share your experience
+          and help other travellers choose their journey.
+        </p>
+
+        <form id="reviewForm">
+
+          <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input
+              type="text"
+              id="customerName"
+              placeholder="Enter your name"
+              maxlength="50"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label>Your Rating</label>
+
+            <div class="star-rating" id="starRating">
+              <button type="button" data-rating="1" aria-label="1 star">★</button>
+              <button type="button" data-rating="2" aria-label="2 stars">★</button>
+              <button type="button" data-rating="3" aria-label="3 stars">★</button>
+              <button type="button" data-rating="4" aria-label="4 stars">★</button>
+              <button type="button" data-rating="5" aria-label="5 stars">★</button>
+            </div>
+
+            <input type="hidden" id="customerRating" value="0">
+            <small id="ratingHint">Select your rating</small>
+          </div>
+
+          <div class="form-group">
+            <label for="reviewMessage">Your Review</label>
+            <textarea
+              id="reviewMessage"
+              rows="5"
+              placeholder="Tell us about your travel experience..."
+              maxlength="1000"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" id="submitReview" class="submit-review-btn">
+            Submit Review
+          </button>
+
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+          <small class="review-note">
+            Your review will be displayed after approval.
+          </small>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="reviews-footer">
+    <p>© <span id="currentYear"></span> Hashika Holidays. All Rights Reserved.</p>
+  </footer>
+
+  <script type="module" src="/src/reviews.js"></script>
+
+</body>
+</html>
